@@ -1,0 +1,12 @@
+# Compiled Java output
+out/
+*.class
+
+# Sensitive configuration files
+*.env
+*.properties
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
