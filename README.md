@@ -232,8 +232,8 @@ Standalone console test classes are included in `src/`:
 ## 15. Author / Academic Project Information
 
 - **Project:** VolunTrack: Volunteer & Social Work Management Platform (OJT Project)
-- **Author:** `[Your Name]`
-- **College / Institute:** `[Your College Name]`
-- **Department:** `[Your Department]`
-- **Guide / Mentor:** `[Guide Name]`
-- **Academic Year:** `[Year]`
+- **Author:** `[ Snehil Singh ]`
+- **College / Institute:** `[Vartak College]`
+- **Department:** `[Computer Science]`
+- **Guide / Mentor:** `[ Maseera Shaikh]`
+- **Academic Year:** `[2026-2027]`
